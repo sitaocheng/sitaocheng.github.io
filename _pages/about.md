@@ -172,3 +172,7 @@ I am always glad to talk about research, so please feel free to [reach out](mail
 - Reviewer: ARR, ICLR, ICML, NeurIPS
 - Volunteer: ACL 2024
 {: .plain-list}
+
+<div class="visitor-map" style="max-width:300px;margin:28px auto 0;">
+<script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=BTb8c32OCL4ZYF1hFh5PDmsg8UOyb-kUegr53uaCeS0&cl=ffffff&w=a"></script>
+</div>
