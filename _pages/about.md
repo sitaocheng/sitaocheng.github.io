@@ -26,6 +26,7 @@ I am always glad to talk about research, so please feel free to [reach out](mail
 <div class="news-panel">
 <div class="news-feed" markdown="1" tabindex="0" role="region" aria-label="Recent news">
 
+- **2026-12** Two papers accepted to ICLR 2027: [X-Tree](https://sitaocheng.github.io/xtree/) and [Epistemic Context Learning](https://arxiv.org/abs/2601.21742).
 - **2026-10** Attended COLM 2026 in San Francisco.
 - **2026-08** Joined Samaya AI as a Student Researcher.
 - **2026-04** Attended ICLR 2026 in Rio de Janeiro.
@@ -53,15 +54,6 @@ I am always glad to talk about research, so please feel free to [reach out](mail
 
 <div class="pub-cards">
 <div class="pub-card">
-  <a class="pub-thumb" href="https://sitaocheng.github.io/xtree/" aria-hidden="true" tabindex="-1"><img src="/images/pubs/xtree.png" alt="" loading="lazy"></a>
-  <div class="pub-body">
-    <a class="pub-title" href="https://sitaocheng.github.io/xtree/">X-Tree: Tokenizing Reusable Experience for Efficient Agent Generalization</a>
-    <div class="pub-authors"><strong>Sitao Cheng</strong>, Xunjian Yin, Zhiyuan Sun, Yuxuan Li, Ruiwen Zhou, Xiangru Jian, Victor Zhong</div>
-    <div class="pub-venue">Preprint, 2026</div>
-    <div class="pub-links"><a href="https://arxiv.org/abs/2609.32993">Paper</a> <a href="https://sitaocheng.github.io/xtree/">Project page</a> <a href="https://sitaocheng.github.io/xtree/blog.html">Blog</a> <a href="https://github.com/sitaocheng/X-Tree">Code</a></div>
-  </div>
-</div>
-<div class="pub-card">
   <a class="pub-thumb" href="https://sitaocheng.github.io/atomic/" aria-hidden="true" tabindex="-1"><img src="/images/pubs/atomic.png" alt="" loading="lazy"></a>
   <div class="pub-body">
     <a class="pub-title" href="https://sitaocheng.github.io/atomic/">From Atomic to Composite: Reinforcement Learning Enables Generalization in Complementary Reasoning</a>
@@ -79,21 +71,21 @@ I am always glad to talk about research, so please feel free to [reach out](mail
     <div class="pub-links"><a href="https://arxiv.org/abs/2512.13399">Paper</a> <a href="https://sitaocheng.github.io/derl/">Project page</a> <a href="https://github.com/sitaocheng/DERL">Code</a> <a href="https://huggingface.co/DifferentiableEvolutionaryRL">Models</a></div>
   </div>
 </div>
-<div class="pub-card">
-  <a class="pub-thumb" href="https://arxiv.org/pdf/2601.21742" aria-hidden="true" tabindex="-1"><img src="/images/pubs/ecl.png" alt="" loading="lazy"></a>
-  <div class="pub-body">
-    <a class="pub-title" href="https://arxiv.org/pdf/2601.21742">Epistemic Context Learning: Building Trust the Right Way in LLM-Based Multi-Agent Systems</a>
-    <div class="pub-authors">Ruiwen Zhou*, Maojia Song*, Xiaobao Wu, <strong>Sitao Cheng</strong>, Xunjian Yin, Yuxi Xie, Zoey Hao, Wenyue Hua, Liangming Pan, Soujanya Poria, Min-Yen Kan</div>
-    <div class="pub-note">* Equal contribution</div><div class="pub-venue">Preprint, 2026</div>
-    <div class="pub-links"><a href="https://arxiv.org/pdf/2601.21742">Paper</a> <a href="https://github.com/skyriver-2000/epistemic-context-learning">Code</a></div>
-  </div>
-</div>
 </div>
 
 
 ## Selected Publications
 
 <div class="pub-cards">
+<div class="pub-card">
+  <a class="pub-thumb" href="https://sitaocheng.github.io/xtree/" aria-hidden="true" tabindex="-1"><img src="/images/pubs/xtree.png" alt="" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="pub-title" href="https://sitaocheng.github.io/xtree/">X-Tree: Tokenizing Reusable Experience for Efficient Agent Generalization</a>
+    <div class="pub-authors"><strong>Sitao Cheng</strong>, Xunjian Yin, Zhiyuan Sun, Yuxuan Li, Ruiwen Zhou, Xiangru Jian, Victor Zhong</div>
+    <div class="pub-venue">ICLR 2027</div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2609.32993">Paper</a> <a href="https://sitaocheng.github.io/xtree/">Project page</a> <a href="https://sitaocheng.github.io/xtree/blog.html">Blog</a> <a href="https://github.com/sitaocheng/X-Tree">Code</a></div>
+  </div>
+</div>
 <div class="pub-card">
   <a class="pub-thumb" href="https://arxiv.org/abs/2410.08414" aria-hidden="true" tabindex="-1"><img src="/images/pubs/interplay.png" alt="" loading="lazy"></a>
   <div class="pub-body">
