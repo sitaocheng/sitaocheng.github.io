@@ -11,11 +11,11 @@ main:
   # - title: "Resources"
   #   url: /resources/
 
-  - title: "CV"
-    url: /cv/
-
   - title: "Projects"
     url: /projects/
+
+  - title: "CV"
+    url: /cv/
       
   # - title: "Talks"
   #   url: /talks/    
