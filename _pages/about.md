@@ -15,7 +15,7 @@ I study *efficient* and *autonomous* generalization of AI: how to capture meta-l
 
 1. **Learning from experience.** How to structurally model reusable skills from experience and train them into model weights.
 2. **Learning without supervision.** How an agent can find the boundary of its own capability and improve itself by proposing its own training data.
-3. **Conditions for generalization.** When reinforcement learning drives compositional generalization, and how an agent can propose its own reward function.
+3. **Conditions for generalization.** The conditions of RL-driven compositional generalization, and how an agent can propose its own reward function to self-improve.
 {: .research-list}
 
 I am always glad to talk about research, so please feel free to [reach out](mailto:sitao.cheng@uwaterloo.ca). You can also read my [CV](https://sitaocheng.github.io/files/sitao_cheng_cv_2026_11.pdf).
