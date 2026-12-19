@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am Sitao Cheng, a Ph.D. student at the University of Waterloo, fortunate to be advised by Prof. [Victor Zhong](https://www.victorzhong.com/). I am currently a Student Researcher at [Samaya AI](https://samaya.ai/), working with [Yuhao Zhang](https://yuhao.im/). <!-- I closely work with Prof. [Liangming Pan](https://liangmingpan.bio/).  --> Before that, I worked with Prof. [William Wang](https://sites.cs.ucsb.edu/~william/index.html) at UC Santa Barbara, interned at [Microsoft Research](https://www.microsoft.com/en-us/research/group/data-knowledge-intelligence/), and received my Master's degree from Nanjing University.
+Hi, I am Sitao Cheng, a Ph.D. student at the University of Waterloo, fortunate to be advised by Prof. [Victor Zhong](https://www.victorzhong.com/). I am currently a Student Researcher at [Samaya AI](https://samaya.ai/), working with [Yuhao Zhang](https://yuhao.im/). <!-- I closely work with Prof. [Liangming Pan](https://liangmingpan.bio/).  --> Before that, I was at the UCSB NLP Group with Prof. [William Wang](https://sites.cs.ucsb.edu/~william/index.html), [Microsoft Research](https://www.microsoft.com/en-us/research/group/data-knowledge-intelligence/), and Nanjing University.
 {: .intro}
 
 I study *efficient* and *autonomous* generalization of AI: how to capture meta-level composition to improve with limited resources. I work across language agents, reinforcement learning, harness engineering, and neural-symbolic reasoning. Three questions drive my current work:
