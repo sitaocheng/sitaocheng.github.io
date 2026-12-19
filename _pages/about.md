@@ -7,15 +7,15 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am Sitao Cheng, a Ph.D. student at the University of Waterloo, fortunate to be advised by Prof. [Victor Zhong](https://www.victorzhong.com/). I am currently a Student Researcher at [Samaya AI](https://samaya.ai/), working with [Yuhao Zhang](https://yuhao.im/). <!-- I closely work with Prof. [Liangming Pan](https://liangmingpan.bio/).  --> Before that, I was a research scholar in the UCSB NLP Group with Prof. [William Wang](https://sites.cs.ucsb.edu/~william/index.html), and a research intern at [Microsoft Research Asia](https://www.microsoft.com/en-us/research/group/data-knowledge-intelligence/). I received my Master's degree from Nanjing University.
+Hi, I am Sitao Cheng, a Ph.D. student at the University of Waterloo, fortunate to be advised by Prof. [Victor Zhong](https://www.victorzhong.com/). I am currently a Student Researcher at [Samaya AI](https://samaya.ai/), working with [Yuhao Zhang](https://yuhao.im/). <!-- I closely work with Prof. [Liangming Pan](https://liangmingpan.bio/).  --> Before that, I worked with Prof. [William Wang](https://sites.cs.ucsb.edu/~william/index.html) at UC Santa Barbara, interned at [Microsoft Research](https://www.microsoft.com/en-us/research/group/data-knowledge-intelligence/), and received my Master's degree from Nanjing University.
 {: .intro}
 
-My research asks how reasoning in large language models can generalize *efficiently*: how a model can autonomously compose the skills it already has (parametric) with newly acquired ones (contextual), and recursively improve itself. I work across language agents, reinforcement learning, retrieval-augmented generation (RAG), and neural-symbolic reasoning. Three questions drive my current work:
+I study *efficient* and *autonomous* generalization of AI: how to capture meta-level composition to improve with limited resources. I work across language agents, reinforcement learning, harness engineering, and neural-symbolic reasoning. Three questions drive my current work:
 {: .intro}
 
-1. **Efficient generalization of language agents.** How can an agent build a reusable hierarchy of skills from its own experience, and how can training teach it to capture how those skills compose?
-2. **RL and compositional generalization.** Which training strategies produce models that compose skills they were never explicitly taught, and what does that reveal about how RL works?
-3. **Automatic reward modeling.** Can reward functions be *discovered* rather than hand-designed, by a reward proposer that learns from its own trials?
+1. **Learning from experience.** How to structurally model reusable skills from experience and train them into model weights.
+2. **Learning without supervision.** How an agent can find the boundary of its own capability and improve itself by proposing its own training data.
+3. **Conditions for generalization.** When reinforcement learning drives compositional generalization, and how an agent can propose its own reward function.
 {: .research-list}
 
 I am always glad to talk about research, so please feel free to [reach out](mailto:sitao.cheng@uwaterloo.ca). You can also read my [CV](https://sitaocheng.github.io/files/sitao_cheng_cv_2026_11.pdf).
