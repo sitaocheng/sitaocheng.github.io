@@ -58,7 +58,6 @@ I am always glad to talk about research, so please feel free to [reach out](mail
   <div class="pub-body">
     <a class="pub-title" href="https://arxiv.org/abs/2612.31742">RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision</a>
     <div class="pub-authors"><strong>Sitao Cheng</strong>, O. Ozan Koyluoglu, Thejas Venkatesh, Richard Diehl Martinez, Ashwin Paranjape, Victor Zhong, Yuhao Zhang</div>
-    <div class="pub-venue">Preprint, 2026</div>
     <div class="pub-links"><a href="https://arxiv.org/abs/2612.31742">Paper</a></div>
   </div>
 </div>
@@ -67,7 +66,6 @@ I am always glad to talk about research, so please feel free to [reach out](mail
   <div class="pub-body">
     <a class="pub-title" href="https://sitaocheng.github.io/atomic/">From Atomic to Composite: Reinforcement Learning Enables Generalization in Complementary Reasoning</a>
     <div class="pub-authors"><strong>Sitao Cheng</strong>, Xunjian Yin, Ruiwen Zhou, Yuxuan Li, Xinyi Wang, Liangming Pan, William Yang Wang, Victor Zhong</div>
-    <div class="pub-venue">Preprint, 2025</div>
     <div class="pub-links"><a href="https://arxiv.org/pdf/2512.01970">Paper</a> <a href="https://sitaocheng.github.io/atomic/">Project page</a> <a href="https://github.com/sitaocheng/from_atomic_to_composite">Code</a> <a href="https://huggingface.co/datasets/sitao/From_atomic_to_composite">Data</a></div>
   </div>
 </div>
@@ -76,7 +74,7 @@ I am always glad to talk about research, so please feel free to [reach out](mail
   <div class="pub-body">
     <a class="pub-title" href="https://sitaocheng.github.io/derl/">Dual-Evolving Reinforcement Learning for Automated Reward Design</a>
     <div class="pub-authors"><strong>Sitao Cheng*</strong>, Tianle Li*, Xuhan Huang*, Xunjian Yin, Difan Zou</div>
-    <div class="pub-note">* Equal contribution</div><div class="pub-venue">Preprint, 2026</div>
+    <div class="pub-note">* Equal contribution</div>
     <div class="pub-links"><a href="https://arxiv.org/abs/2512.13399">Paper</a> <a href="https://sitaocheng.github.io/derl/">Project page</a> <a href="https://github.com/sitaocheng/DERL">Code</a> <a href="https://huggingface.co/DifferentiableEvolutionaryRL">Models</a></div>
   </div>
 </div>
