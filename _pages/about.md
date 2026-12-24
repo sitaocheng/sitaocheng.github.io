@@ -54,6 +54,15 @@ I am always glad to talk about research, so please feel free to [reach out](mail
 
 <div class="pub-cards">
 <div class="pub-card">
+  <a class="pub-thumb" href="https://arxiv.org/abs/2612.31742" aria-hidden="true" tabindex="-1"><img src="/images/pubs/ripple.png" alt="" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="pub-title" href="https://arxiv.org/abs/2612.31742">RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision</a>
+    <div class="pub-authors"><strong>Sitao Cheng</strong>, O. Ozan Koyluoglu, Thejas Venkatesh, Richard Diehl Martinez, Ashwin Paranjape, Victor Zhong, Yuhao Zhang</div>
+    <div class="pub-venue">Preprint, 2026</div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2612.31742">Paper</a></div>
+  </div>
+</div>
+<div class="pub-card">
   <a class="pub-thumb" href="https://sitaocheng.github.io/atomic/" aria-hidden="true" tabindex="-1"><img src="/images/pubs/atomic.png" alt="" loading="lazy"></a>
   <div class="pub-body">
     <a class="pub-title" href="https://sitaocheng.github.io/atomic/">From Atomic to Composite: Reinforcement Learning Enables Generalization in Complementary Reasoning</a>
