@@ -87,15 +87,6 @@ I am always glad to talk about research, so please feel free to [reach out](mail
   </div>
 </div>
 <div class="pub-card">
-  <a class="pub-thumb" href="https://arxiv.org/abs/2410.08414" aria-hidden="true" tabindex="-1"><img src="/images/pubs/interplay.png" alt="" loading="lazy"></a>
-  <div class="pub-body">
-    <a class="pub-title" href="https://arxiv.org/abs/2410.08414">Understanding the Interplay between Parametric and Contextual Knowledge for Large Language Models</a>
-    <div class="pub-authors"><strong>Sitao Cheng</strong>, Liangming Pan, Xunjian Yin, Xinyi Wang, William Yang Wang</div>
-    <div class="pub-venue">KnowFM Workshop @ ACL 2025 <span class="pub-badge">Oral</span></div>
-    <div class="pub-links"><a href="https://arxiv.org/abs/2410.08414">Paper</a> <a href="https://github.com/sitaocheng/Knowledge_Interplay">Code</a></div>
-  </div>
-</div>
-<div class="pub-card">
   <a class="pub-thumb" href="https://arxiv.org/abs/2403.08593" aria-hidden="true" tabindex="-1"><img src="/images/pubs/readi.png" alt="" loading="lazy"></a>
   <div class="pub-body">
     <a class="pub-title" href="https://arxiv.org/abs/2403.08593">Call Me When Necessary: LLMs can Efficiently and Faithfully Reason over Structured Environments</a>
@@ -105,12 +96,12 @@ I am always glad to talk about research, so please feel free to [reach out](mail
   </div>
 </div>
 <div class="pub-card">
-  <a class="pub-thumb" href="https://arxiv.org/abs/2507.01335" aria-hidden="true" tabindex="-1"><img src="/images/pubs/ledom.png" alt="" loading="lazy"></a>
+  <a class="pub-thumb" href="https://arxiv.org/abs/2410.08414" aria-hidden="true" tabindex="-1"><img src="/images/pubs/interplay.png" alt="" loading="lazy"></a>
   <div class="pub-body">
-    <a class="pub-title" href="https://arxiv.org/abs/2507.01335">LEDOM: Reverse Language Model</a>
-    <div class="pub-authors">Xunjian Yin, <strong>Sitao Cheng</strong>, Yuxi Xie, Xinyu Hu, Li Lin, Xinyi Wang, Liangming Pan, William Yang Wang, Xiaojun Wan</div>
-    <div class="pub-venue">ACL 2026 <span class="pub-badge">Oral</span></div>
-    <div class="pub-links"><a href="https://arxiv.org/abs/2507.01335">Paper</a> <a href="https://huggingface.co/Corning/Reverse-Model-7B-348B">Model</a></div>
+    <a class="pub-title" href="https://arxiv.org/abs/2410.08414">Understanding the Interplay between Parametric and Contextual Knowledge for Large Language Models</a>
+    <div class="pub-authors"><strong>Sitao Cheng</strong>, Liangming Pan, Xunjian Yin, Xinyi Wang, William Yang Wang</div>
+    <div class="pub-venue">KnowFM Workshop @ ACL 2025 <span class="pub-badge">Oral</span></div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2410.08414">Paper</a> <a href="https://github.com/sitaocheng/Knowledge_Interplay">Code</a></div>
   </div>
 </div>
 <div class="pub-card">
@@ -120,6 +111,15 @@ I am always glad to talk about research, so please feel free to [reach out](mail
     <div class="pub-authors">Xiang Huang*, <strong>Sitao Cheng*</strong>, Shanshan Huang, Jiayu Shen, Yong Xu, Chaoyun Zhang, Yuzhong Qu</div>
     <div class="pub-note">* Equal contribution</div><div class="pub-venue">ACL 2024 <span class="pub-badge">Oral</span></div>
     <div class="pub-links"><a href="https://arxiv.org/abs/2403.11886">Paper</a> <a href="https://github.com/cdhx/QueryAgent">Code</a></div>
+  </div>
+</div>
+<div class="pub-card">
+  <a class="pub-thumb" href="https://arxiv.org/abs/2507.01335" aria-hidden="true" tabindex="-1"><img src="/images/pubs/ledom.png" alt="" loading="lazy"></a>
+  <div class="pub-body">
+    <a class="pub-title" href="https://arxiv.org/abs/2507.01335">LEDOM: Reverse Language Model</a>
+    <div class="pub-authors">Xunjian Yin, <strong>Sitao Cheng</strong>, Yuxi Xie, Xinyu Hu, Li Lin, Xinyi Wang, Liangming Pan, William Yang Wang, Xiaojun Wan</div>
+    <div class="pub-venue">ACL 2026 <span class="pub-badge">Oral</span></div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2507.01335">Paper</a> <a href="https://huggingface.co/Corning/Reverse-Model-7B-348B">Model</a></div>
   </div>
 </div>
 <div class="pub-card">
@@ -138,15 +138,6 @@ I am always glad to talk about research, so please feel free to [reach out](mail
     <div class="pub-authors">Ziyuan Zhuang, Zhiyang Zhang, <strong>Sitao Cheng</strong>, Fangkai Yang, Jia Liu, Shujian Huang, Qingwei Lin, Saravan Rajmohan, Dongmei Zhang, Qi Zhang</div>
     <div class="pub-venue">EMNLP 2024</div>
     <div class="pub-links"><a href="https://www.arxiv.org/abs/2408.04259">Paper</a> <a href="https://github.com/NIL-zhuang/EfficientRAG-official">Code</a></div>
-  </div>
-</div>
-<div class="pub-card">
-  <a class="pub-thumb" href="https://arxiv.org/abs/2412.08972" aria-hidden="true" tabindex="-1"><img src="/images/pubs/rulearena.png" alt="" loading="lazy"></a>
-  <div class="pub-body">
-    <a class="pub-title" href="https://arxiv.org/abs/2412.08972">RuleArena: A Benchmark for Rule-Guided Reasoning with LLMs in Real-World Scenarios</a>
-    <div class="pub-authors">Ruiwen Zhou, Wenyue Hua, Liangming Pan, <strong>Sitao Cheng</strong>, Xiaobao Wu, En Yu, William Yang Wang</div>
-    <div class="pub-venue">ACL 2025</div>
-    <div class="pub-links"><a href="https://arxiv.org/abs/2412.08972">Paper</a> <a href="https://github.com/skyriver-2000/RuleArena">Code</a></div>
   </div>
 </div>
 </div>
